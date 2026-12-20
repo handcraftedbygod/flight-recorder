@@ -1,0 +1,153 @@
+11733 1797627299.079316 execve("/usr/bin/python3", ["python3", "examples/demo_workload.py"], 0x7ffc4a5f26b8 /* 46 vars */) = 0
+11733 1797627299.079790 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+11733 1797627299.079997 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libm.so.6>
+11733 1797627299.080275 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libz.so.1.3>
+11733 1797627299.080547 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1>
+11733 1797627299.080819 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+11733 1797627299.081877 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+11733 1797627299.082049 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>
+11733 1797627299.085715 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+11733 1797627299.085812 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+11733 1797627299.085933 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/python3._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+11733 1797627299.085978 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/python3.12._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+11733 1797627299.086025 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+11733 1797627299.087313 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3</usr/share/zoneinfo/Etc/UTC>
+11733 1797627299.087766 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/src", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</agent/repos/tmp-eacab1616ec46415/src>
+11733 1797627299.088188 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12>
+11733 1797627299.088711 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc>
+11733 1797627299.089526 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/encodings>
+11733 1797627299.089894 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc>
+11733 1797627299.090593 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc>
+11733 1797627299.095022 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/local/lib/python3.12/dist-packages>
+11733 1797627299.095243 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3/dist-packages>
+11733 1797627299.095494 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages/distutils-precedence.pth", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3/dist-packages/distutils-precedence.pth>
+11733 1797627299.096098 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/lib/python3.12/lib-dynload>
+11733 1797627299.096481 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/local/lib/python3.12/dist-packages>
+11733 1797627299.096756 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/lib/python3/dist-packages>
+11733 1797627299.097170 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 4</usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc>
+11733 1797627299.097919 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/sitecustomize.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/sitecustomize.cpython-312.pyc>
+11733 1797627299.098492 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo_workload.py", O_RDONLY|O_CLOEXEC) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo_workload.py>
+11733 1797627299.099203 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo_workload.py", O_RDONLY) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo_workload.py>
+11733 1797627299.100195 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</agent/repos/tmp-eacab1616ec46415/examples>
+11733 1797627299.100484 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/__future__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/__future__.cpython-312.pyc>
+11733 1797627299.100892 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/socket.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/socket.cpython-312.pyc>
+11733 1797627299.101666 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/selectors.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/selectors.cpython-312.pyc>
+11733 1797627299.102267 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc>
+11733 1797627299.103152 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/keyword.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/keyword.cpython-312.pyc>
+11733 1797627299.103512 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/operator.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/operator.cpython-312.pyc>
+11733 1797627299.104062 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/reprlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/reprlib.cpython-312.pyc>
+11733 1797627299.104791 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/collections>
+11733 1797627299.105033 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc>
+11733 1797627299.105842 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/enum.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/enum.cpython-312.pyc>
+11733 1797627299.106633 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/types.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/types.cpython-312.pyc>
+11733 1797627299.107230 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/functools.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/functools.cpython-312.pyc>
+11733 1797627299.109796 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/subprocess.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/subprocess.cpython-312.pyc>
+11733 1797627299.111013 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/locale.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/locale.cpython-312.pyc>
+11733 1797627299.112048 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc>
+11733 1797627299.112707 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/re>
+11733 1797627299.112976 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc>
+11733 1797627299.113632 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc>
+11733 1797627299.114314 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc>
+11733 1797627299.115084 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc>
+11733 1797627299.115963 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/copyreg.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/copyreg.cpython-312.pyc>
+11733 1797627299.116996 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/signal.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/signal.cpython-312.pyc>
+11733 1797627299.117901 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/threading.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/threading.cpython-312.pyc>
+11733 1797627299.118793 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/_weakrefset.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/_weakrefset.cpython-312.pyc>
+11733 1797627299.120712 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/warnings.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/warnings.cpython-312.pyc>
+11733 1797627299.121429 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/contextlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/contextlib.cpython-312.pyc>
+11733 1797627299.123002 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/pathlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/pathlib.cpython-312.pyc>
+11733 1797627299.123892 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc>
+11733 1797627299.124572 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc>
+11733 1797627299.124986 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/urllib>
+11733 1797627299.125276 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc>
+11733 1797627299.126045 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc>
+11733 1797627299.130680 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/opened-by-demo.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0666) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo-work/opened-by-demo.txt>
+11733 1797627299.130993 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/opened-by-demo.txt", O_RDONLY|O_CLOEXEC) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo-work/opened-by-demo.txt>
+11733 1797627299.131421 vfork( <unfinished ...>
+11737 1797627299.133122 execve("/usr/bin/python3", ["/usr/bin/python3", "/agent/repos/tmp-eacab1616ec46415/examples/demo_server.py", "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/port.txt", "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/ready.txt"], 0x7ffeeef91830 /* 46 vars */ <unfinished ...>
+11733 1797627299.133223 <... vfork resumed>) = 11737
+11737 1797627299.133290 <... execve resumed>) = 0
+11737 1797627299.133507 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+11737 1797627299.133668 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libm.so.6>
+11737 1797627299.133860 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libz.so.1.3>
+11737 1797627299.134041 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1>
+11737 1797627299.134223 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+11737 1797627299.134945 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+11737 1797627299.135058 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>
+11737 1797627299.138253 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+11737 1797627299.138300 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+11737 1797627299.138385 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/python3._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+11737 1797627299.138416 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/python3.12._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+11737 1797627299.138448 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+11737 1797627299.139568 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3</usr/share/zoneinfo/Etc/UTC>
+11737 1797627299.139910 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/src", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</agent/repos/tmp-eacab1616ec46415/src>
+11737 1797627299.140198 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12>
+11737 1797627299.140597 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc>
+11737 1797627299.141240 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/encodings>
+11737 1797627299.141510 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc>
+11737 1797627299.142064 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc>
+11737 1797627299.145430 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/local/lib/python3.12/dist-packages>
+11737 1797627299.145572 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3/dist-packages>
+11737 1797627299.145770 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages/distutils-precedence.pth", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3/dist-packages/distutils-precedence.pth>
+11737 1797627299.146234 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/lib/python3.12/lib-dynload>
+11737 1797627299.146504 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/local/lib/python3.12/dist-packages>
+11737 1797627299.146678 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/lib/python3/dist-packages>
+11737 1797627299.146962 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 4</usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc>
+11737 1797627299.147511 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/sitecustomize.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/sitecustomize.cpython-312.pyc>
+11737 1797627299.147892 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo_server.py", O_RDONLY|O_CLOEXEC) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo_server.py>
+11737 1797627299.148389 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo_server.py", O_RDONLY) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo_server.py>
+11737 1797627299.149002 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</agent/repos/tmp-eacab1616ec46415/examples>
+11737 1797627299.149236 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/__future__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/__future__.cpython-312.pyc>
+11737 1797627299.149626 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/socket.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/socket.cpython-312.pyc>
+11737 1797627299.150484 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/selectors.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/selectors.cpython-312.pyc>
+11737 1797627299.150999 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc>
+11737 1797627299.151854 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/keyword.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/keyword.cpython-312.pyc>
+11737 1797627299.152226 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/operator.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/operator.cpython-312.pyc>
+11737 1797627299.152773 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/reprlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/reprlib.cpython-312.pyc>
+11737 1797627299.153499 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/collections>
+11737 1797627299.153895 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc>
+11737 1797627299.154834 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/enum.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/enum.cpython-312.pyc>
+11737 1797627299.155613 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/types.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/types.cpython-312.pyc>
+11737 1797627299.156211 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/functools.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/functools.cpython-312.pyc>
+11737 1797627299.158883 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/pathlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/pathlib.cpython-312.pyc>
+11737 1797627299.159957 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc>
+11737 1797627299.160628 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc>
+11737 1797627299.161437 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/re>
+11737 1797627299.161653 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc>
+11737 1797627299.162188 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc>
+11737 1797627299.162665 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc>
+11737 1797627299.163695 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc>
+11737 1797627299.164411 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/copyreg.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/copyreg.cpython-312.pyc>
+11737 1797627299.164902 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/warnings.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/warnings.cpython-312.pyc>
+11737 1797627299.165602 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc>
+11737 1797627299.165907 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/python3.12/urllib>
+11737 1797627299.166103 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc>
+11737 1797627299.166837 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc>
+11737 1797627299.171620 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3<TCP:[43261]>
+11737 1797627299.172134 bind(3<TCP:[43261]>, {sa_family=AF_INET, sin_port=htons(0), sin_addr=inet_addr("127.0.0.1")}, 16) = 0
+11737 1797627299.172429 getsockname(3<TCP:[127.0.0.1:43499]>, {sa_family=AF_INET, sin_port=htons(43499), sin_addr=inet_addr("127.0.0.1")}, [16]) = 0
+11737 1797627299.172687 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/port.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0666) = 4</agent/repos/tmp-eacab1616ec46415/examples/demo-work/port.txt>
+11737 1797627299.172913 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/ready.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0666) = 4</agent/repos/tmp-eacab1616ec46415/examples/demo-work/ready.txt>
+11737 1797627299.173077 accept4(3<TCP:[127.0.0.1:43499]>,  <unfinished ...>
+11733 1797627299.173778 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/port.txt", O_RDONLY|O_CLOEXEC) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo-work/port.txt>
+11733 1797627299.174363 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/encodings/__pycache__/idna.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/encodings/__pycache__/idna.cpython-312.pyc>
+11733 1797627299.175195 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/python3.12/__pycache__/stringprep.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3</usr/lib/python3.12/__pycache__/stringprep.cpython-312.pyc>
+11733 1797627299.176449 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 3<TCP:[42576]>
+11733 1797627299.176840 connect(3<TCP:[42576]>, {sa_family=AF_INET, sin_port=htons(43499), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress)
+11737 1797627299.177175 <... accept4 resumed>{sa_family=AF_INET, sin_port=htons(59750), sin_addr=inet_addr("127.0.0.1")}, [16], SOCK_CLOEXEC) = 4<TCP:[127.0.0.1:43499->127.0.0.1:59750]>
+11737 1797627299.177464 getsockname(4<TCP:[127.0.0.1:43499->127.0.0.1:59750]>, {sa_family=AF_INET, sin_port=htons(43499), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+11733 1797627299.177516 sendto(3<TCP:[127.0.0.1:59750->127.0.0.1:43499]>, "flightrec-demo", 14, 0, NULL, 0) = 14
+11737 1797627299.177787 sendto(4<TCP:[127.0.0.1:43499->127.0.0.1:59750]>, "pong", 4, 0, NULL, 0) = 4
+11733 1797627299.177930 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/agent/repos/tmp-eacab1616ec46415/examples/demo-work/echo.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0666) = 3</agent/repos/tmp-eacab1616ec46415/examples/demo-work/echo.txt>
+11733 1797627299.178158 vfork( <unfinished ...>
+11750 1797627299.178670 execve("/bin/echo", ["/bin/echo", "demo-child"], 0x7ffeeef91830 /* 46 vars */ <unfinished ...>
+11733 1797627299.178778 <... vfork resumed>) = 11750
+11750 1797627299.178835 <... execve resumed>) = 0
+11750 1797627299.179127 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+11750 1797627299.179291 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+11750 1797627299.179799 openat(AT_FDCWD</agent/repos/tmp-eacab1616ec46415>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+11750 1797627299.180023 +++ exited with 0 +++
+11733 1797627299.180049 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=11750, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+11737 1797627299.181459 +++ exited with 0 +++
+11733 1797627299.181476 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=11737, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+11733 1797627299.188961 +++ exited with 0 +++
